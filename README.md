@@ -14,6 +14,7 @@ Laboratório de estudos sobre IA Generativa utilizando:
 - [x] Chat básico
 - [x] Prompt Templates
 - [x] Memory
+- [x] System Prompt
 - [ ] PDF Reader
 - [ ] ChromaDB
 - [ ] RAG
