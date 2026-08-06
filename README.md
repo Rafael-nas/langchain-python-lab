@@ -16,6 +16,7 @@ Laboratório de estudos sobre IA Generativa utilizando:
 - [x] Memory
 - [x] System Prompt
 - [x] PDF Reader
+- [ ] Embeddings
 - [ ] ChromaDB
 - [ ] RAG
 - [ ] AI Agents
