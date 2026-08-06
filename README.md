@@ -12,8 +12,8 @@ Laboratório de estudos sobre IA Generativa utilizando:
 
 - [x] Azure AI Foundry
 - [x] Chat básico
-- [ ] Prompt Templates
-- [ ] Memory
+- [x] Prompt Templates
+- [x] Memory
 - [ ] PDF Reader
 - [ ] ChromaDB
 - [ ] RAG
