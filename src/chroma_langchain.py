@@ -19,9 +19,17 @@ vector_store = Chroma(
 )
 
 vector_store.add_texts([
-    "Java é uma linguagem orientada a objetos.",
-    "Spring Boot é um framework Java.",
-    "Azure é uma plataforma de cloud computing."
+    """
+    Java é uma linguagem orientada a objetos.
+    Foi criada pela Sun Microsystems.
+    """,
+    """
+    Spring Boot é um framework Java.
+    Facilita a criação de APIs REST.
+    """,
+    """
+    Azure é uma plataforma de cloud computing da Microsoft.
+    """
 ])
 
 resultado = vector_store.similarity_search(

@@ -19,7 +19,7 @@ Laboratório de estudos sobre IA Generativa utilizando:
 - [x] Embeddings
 - [x] ChromaDB
 - [x] Retriever
-- [ ] RAG
+- [x] RAG
 - [ ] AI Agents
 - [ ] LangGraph
 - [ ] Streamlit

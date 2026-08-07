@@ -20,7 +20,7 @@ vector_store = Chroma(
 )
 
 retriever = vector_store.as_retriever(
-    search_kwargs={"k": 1}
+    search_kwargs={"k": 2}
 )
 
 docs = retriever.invoke(
